@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A colorful, accessible, and SEO-friendly magazine-style webpage built with HTML5.">
+    <meta name="keywords" content="HTML5, magazine, accessibility, SEO, web design">
+    <meta name="author" content="Nomfundo Mhlongo">
+    <title>🌸 The Digital Bloom | Nomfundo Mhlongo 🌸</title>
+
+    <!-- Internal CSS for decoration -->
+    <style>
+        body {
+            font-family: "Georgia", serif;
+            background-color: #fff8f0;
+            color: #333;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            background-color: #ffccd5;
+            padding: 20px;
+            border-bottom: 4px solid #e75480;
+        }
+
+        h1 {
+            font-size: 2.2em;
+            color: #b30059;
+        }
+
+        nav {
+            background-color: #ffe6eb;
+            text-align: center;
+            padding: 10px;
+            border-bottom: 2px solid #e75480;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #b30059;
+            font-weight: bold;
+        }
+
+        main {
+            margin: 20px;
+            background-color: #fff;
+            border: 2px solid #ffb3c6;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 25px;
+            border-bottom: 1px dashed #ffb3c6;
+            padding-bottom: 10px;
+        }
+
+        article {
+            margin: 15px 0;
+            padding: 10px;
+            border-left: 4px solid #e75480;
+            background-color: #fff5f7;
+        }
+
+        aside {
+            background-color: #ffe6eb;
+            border: 2px solid #ffb3c6;
+            margin: 20px;
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        footer {
+            background-color: #ffccd5;
+            text-align: center;
+            padding: 10px;
+            border-top: 4px solid #e75480;
+        }
+
+        img {
+            max-width: 40%;
+            border-radius: 12px;
+            border: 2px solid #ffb3c6;
+            margin: 10px 0;
+        }
+
+        ul li {
+            list-style: "🌸 ";
+        }
+
+        h2, h3 {
+            color: #b30059;
+        }
+
+        address a {
+            color: #b30059;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <h1>🌸 The Digital Bloom Magazine 🌸</h1>
+        <p><strong>Creativity • Inspiration • Technology</strong></p>
+        <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df?w=800" alt="Creative desk with laptop and flowers">
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#editorial">Editorial</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#lifestyle">Lifestyle</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- EDITORIAL SECTION -->
+        <section id="editorial" aria-labelledby="editorial-heading">
+            <h2 id="editorial-heading">📰 From the Editor’s Desk</h2>
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=800" alt="Editor writing notes on desk">
+            <p>Welcome to this month’s <em>Digital Bloom</em> <p/>
+                 <p>edition — where design meets purpose!</p>
+                 <p> In this issue, we highlight how web creators can craft pages that are not<p/> 
+                   <p> only beautiful but also meaningful and accessible to everyone. 🌷</p>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section id="features" aria-labelledby="features-heading">
+            <h2 id="features-heading">🌟 Featured Articles</h2>
+
+            <article aria-labelledby="feature1-title">
+                <h3 id="feature1-title">💡 The Art of Semantic HTML</h3>
+                <img src="https://images.unsplash.com/photo-1508830524289-0adcbe822b40?w=800" alt="Colorful HTML code on a screen">
+                <p>Every element in HTML5 has a role.
+                    <p>Properly using tags like <code>&lt;section&gt;</code> and 
+                        <p><code>&lt;article&gt;</code> gives your web page structure and meaning</p>
+                            <p> — much like how a magazine uses columns and sections for easy reading.</p>
+            </article>
+
+            <article aria-labelledby="feature2-title">
+                <h3 id="feature2-title">🔖 Accessibility: Beauty for Everyone</h3>
+                <img src="https://images.unsplash.com/photo-1497493292307-31c376b6e479?w=800" alt="Person using a screen reader and laptop">
+                <p>Accessibility ensures everyone can enjoy your content — </p>
+                <p> regardless of ability. Simple steps like descriptive images, </p>
+                    <p>clear headings, and ARIA attributes make your work truly inclusive. 💖</p>
+            </article>
+
+            <article aria-labelledby="feature3-title">
+                <h3 id="feature3-title">🚀 SEO: Let Your Work Be Discovered</h3>
+                <img src="https://images.unsplash.com/photo-1504691342899-8d2d00a76093?w=800" alt="Search engine and analytics dashboard">
+                <p>Good SEO means writing for both humans and search engines.</p>
+                    <p> Add descriptive titles, meta tags, and readable content.</p> 
+                       <p> Let your creativity be seen by the world! 🌍</p>
+            </article>
+        </section>
+
+        <!-- LIFESTYLE SECTION -->
+        <section id="lifestyle" aria-labelledby="lifestyle-heading">
+            <h2 id="lifestyle-heading">🍃 Digital Lifestyle</h2>
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800" alt="Coffee and laptop workspace">
+            <p>Every great creator needs a break!</p>
+                <p>Here are quick tips to keep your mind fresh and inspired:</p>
+            <ul>
+                <li>☕ Take screen breaks — your eyes will thank you.</li>
+                <li>🎧 Play music that fuels your creativity.</li>
+                <li>📝 Sketch your web layout ideas before coding.</li>
+                <li>💬 Join creative web communities online.</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- CONTACT SECTION -->
+    <aside id="contact" aria-label="Contact Information">
+        <h2>📬 Get in Touch</h2>
+        <p>We’d love to hear your ideas, stories, and suggestions! Reach out anytime:</p>
+        <address>
+            ✉️ <a href="mailto:digitalbloom@example.com">digitalbloom@example.com</a><br>
+            📍 Johannesburg, South Africa
+        </address>
+    </aside>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 The Digital Bloom Magazine | Designed by <strong>Nomfundo Mhlongo</strong> 🌷</p>
+    </footer>
+</body>
+</html>
+
+
